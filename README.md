@@ -1,4 +1,23 @@
-# Proyecto 1 — Verificación Funcional del Bus de Interconexión — Arquitectura de Organización
+# Shared-Bus Interconnect Verification (SystemVerilog, constrained-random)
+
+Layered **constrained-random SystemVerilog testbench** for a parameterizable shared serial bus with **round-robin arbitration** (`prll_bs_gnrtr_n_rbtr`), simulated with **Synopsys VCS**.
+
+**Highlights**
+- Object-oriented testbench: transaction, generator, per-terminal drivers and monitors, and a checker/scoreboard, connected with mailboxes.
+- Parameterized runs (number of terminals, packet size, broadcast ID, scenario, seed) and a `make regression` sweep over scenarios and seeds.
+- Per-packet latency logged to CSV and analyzed with **GNUplot** histograms.
+
+**Tech:** SystemVerilog (OOP, randomization, mailboxes) · Synopsys VCS · GNUplot · Bash · Make
+
+Structure: [`EDA_VCS/`](EDA_VCS/) testbench sources · [`sim/`](sim/) runs and results · [`scripts/`](scripts/) automation · [`docs/`](docs/) test plan and DUT spec.
+
+*Course project — Functional Verification, Instituto Tecnológico de Costa Rica, 2026. Team project (pair).*
+
+---
+
+## Documentación original (español)
+
+### Proyecto 1 — Verificación Funcional del Bus de Interconexión — Arquitectura de Organización
 
 ## 1. Descripción General
 

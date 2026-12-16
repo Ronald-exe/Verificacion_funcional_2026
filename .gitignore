@@ -1,0 +1,9 @@
+# VCS build outputs
+csrc/
+simv
+simv.daidir/
+ucli.key
+vc_hdrs.h
+verdi_config_file
+*.vcd
+.nfs*
